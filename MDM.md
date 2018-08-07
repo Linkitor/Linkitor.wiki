@@ -1,5 +1,5 @@
 Seja bem vindo a nossa página que fala sobre MDM
-# O que é MDM?
+# [MDM](https://orange-it.net.br/o-que-e-mdm/)
 
 Antes de explicar o que é MDM precisamos entender por que é uma ferramenta necessária. Vivemos em uma nova era da tecnologia. As pessoas vivem conectadas com seu smartphones, tablets, notebooks e qualquer outro dispositivo. Dificilmente as pessoas hoje não estão conectadas na rede, seja por meio da sua própria rede de dados, seja por meio de uma conexão WIFI. Trafegar dados nunca foi algo tão rápido. Se comunicar nunca foi algo tão fácil. 
 
