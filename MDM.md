@@ -16,16 +16,16 @@ Vamos repetir a pergunta inicial?
 
 ## O que é MDM?
 
-MDM é uma sigla em inglês que significa basicamente Mobile Device Management. Traduzindo para o português, significa Gerenciamento de dispositivos móveis. Em termos simples, significa conseguir gerenciar os dispositivos para que eles sejam utilizados da melhor forma.
+MDM é uma sigla em inglês que significa basicamente [Mobile Device Management](https://orange-it.net.br/o-que-e-mdm/) . Traduzindo para o português, significa [Gerenciamento de Dispositivos Móveis](https://orange-it.net.br/o-que-e-mdm/). Em termos simples, significa conseguir gerenciar os dispositivos para que eles sejam utilizados da melhor forma.
 
 ### Mas como esse tal de MDM faz isso? 
 
-A ferramenta MDM consegue controlar o aparelho do usuário com configurações pré estabelecidas. Então, antes de um aparelhos ser passado para um usuário ele será configurado de forma como a empresa quer.
+A [ferramenta MDM](https://orange-it.net.br/o-que-e-mdm/) consegue controlar o aparelho do usuário com configurações pré estabelecidas. Então, antes de um aparelhos ser passado para um usuário ele será configurado de forma como a empresa quer.
 
 Por exemplo, imagine um motorista de uma empresa de transportes. Ele tem um aparelho fornecido pela empresa. O que ele necessariamente precisa para trabalhar, falando do seu aparelho? A conexão com a rede de dados, um mapa que vai indicar para onde ele deve ir, talvez a câmera por algum motivo especial, um aplicativo da própria e empresa, fazer ligações para a própria empresa ou para números estabelecidos por ela entre alguns outros. Mas esse funcionário não precisa de Youtube, Netflix, aplicativos de jogos, esportes e qualquer outro. 
 
-Investir em uma funcionalidade MDM, vai permitir que tudo isso seja desenhado e aplicado nos aparelhos, de uma forma que apenas os administradores possam modificar o aparelho.
+Investir em uma [funcionalidade MDM](https://orange-it.net.br/o-que-e-mdm/), vai permitir que tudo isso seja desenhado e aplicado nos aparelhos, de uma forma que apenas os administradores possam modificar o aparelho.
 
 Isso gera vários benefícios. Economia financeira para a empresa, visto que o aparelho não vai consumir dados indevidamente; foco no trabalho, pois o usuário não pode se distrair, pelo menos com o aparelho; segurança, pois saindo de qualquer situação pré estabelecida, o aparelho pode ser bloqueado e se tornar inútil.
 
-Por isso, se quiser saber mais, entre em contato com a Orange! Podemos ajudar você a lidar com tudo isso a um baixo custo.
+Por isso, se quiser saber mais, entre em contato com a [Orange!](https://orange-it.net.br)! Podemos ajudar você a lidar com tudo isso a um baixo custo.
