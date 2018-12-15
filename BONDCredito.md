@@ -1,5 +1,5 @@
 [BOND Crédito](https://mirandams.net.br/bond-credito-emprestimo/)
-[Miranda](https://mirandams.net.br/)
+
 [BOND CREDITO](https://mirandams.net.br/bond-credito-emprestimo/) é uma prestadora de serviço especializada em empréstimos consignados para aposentados e pensionistas do INSS, além de servidores públicos federais, estaduais e militares. Rapidez, seriedade, transparência e um profundo respeito pelo cliente e suas necessidades.
 
 Esses são os princípios que identificam o serviço prestado pela BONDCRÉDITO, atualmente nas cidades de [Miranda](https://mirandams.net.br/) e Bodoquena.
